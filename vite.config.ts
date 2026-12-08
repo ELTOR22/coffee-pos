@@ -8,5 +8,5 @@ export default defineConfig({
   optimizeDeps: {
     exclude: ['lucide-react'],
   },
-  base: '/coffee-bar-pos/',
+  base: '/coffee-pos/',
 });
